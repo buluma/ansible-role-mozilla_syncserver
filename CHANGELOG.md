@@ -2,10 +2,20 @@
 
 ## [Unreleased](https://github.com/buluma/ansible-role-mozilla_syncserver/tree/HEAD)
 
-[Full Changelog](https://github.com/buluma/ansible-role-mozilla_syncserver/compare/26.10.9...HEAD)
+[Full Changelog](https://github.com/buluma/ansible-role-mozilla_syncserver/compare/26.11.0...HEAD)
 
 **Merged pull requests:**
 
+- chore\(deps\): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#46](https://github.com/buluma/ansible-role-mozilla_syncserver/pull/46) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#45](https://github.com/buluma/ansible-role-mozilla_syncserver/pull/45) ([dependabot[bot]](https://github.com/apps/dependabot))
+
+## [26.11.0](https://github.com/buluma/ansible-role-mozilla_syncserver/tree/26.11.0) (2026-11-22)
+
+[Full Changelog](https://github.com/buluma/ansible-role-mozilla_syncserver/compare/26.10.9...26.11.0)
+
+**Merged pull requests:**
+
+- Update CHANGELOG.md [\#44](https://github.com/buluma/ansible-role-mozilla_syncserver/pull/44) ([github-actions[bot]](https://github.com/apps/github-actions))
 - ANS-70: Fix changelog workflow [\#43](https://github.com/buluma/ansible-role-mozilla_syncserver/pull/43) ([buluma](https://github.com/buluma))
 - chore\(deps\): bump release-drafter/release-drafter from 7.10.0 to 7.11.0 [\#42](https://github.com/buluma/ansible-role-mozilla_syncserver/pull/42) ([dependabot[bot]](https://github.com/apps/dependabot))
 - chore\(deps\): bump ansible/ansible-lint from 26.10.1 to 26.11.0 [\#41](https://github.com/buluma/ansible-role-mozilla_syncserver/pull/41) ([dependabot[bot]](https://github.com/apps/dependabot))
